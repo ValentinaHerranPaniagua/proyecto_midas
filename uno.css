@@ -1,0 +1,21 @@
+.caja {
+  background-color: lightblue;
+  border: 2px solid blue;
+  padding: 10px;
+  margin: 5px;
+  width: 120px;
+  height: 60px;
+}
+
+/* Diferentes tipos de display */
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+}
+
+.inline-block {
+  display: inline-block;
+}

@@ -1,0 +1,91 @@
+     body{
+        background-color: rgb(255, 254, 254);
+     }
+
+     h2{
+            color:black;
+            background-color: rgb(52, 140, 52);
+            margin-left: 100;
+            border-radius: 10px;
+            border:2px solid forestgreen;
+            max-width: 600px;  /* ancho máximo */
+            margin: 0 auto;  /*margen automatico de la izquierda y de la derecha */
+        }
+        
+     p{
+        padding-left: 50px;
+        padding-right: 50px;
+     }
+
+    .box-login{
+        display: block;
+        width: 400px;
+        border-radius: 5px;
+        border: 1px solid rgb(118, 116, 116);
+        margin: auto;
+    }
+
+    .box-registro{
+        display: block;
+        width: 500px;
+        border-radius: 5px;
+        border: 1px solid rgb(138, 137, 137);
+        margin: auto;
+    }
+
+    input{
+        display: block;
+        width: 200px;
+        border-radius: 5px;
+        border: 1px solid rgb(138, 137, 137);  
+        margin: auto;  
+    }
+
+    h3{
+        color: rgb(0, 0, 0);
+        background-color: rgb(148, 194, 148);
+        padding-left: 50px;
+        padding-right: 50px;
+        max-width: 100px;  /* ancho máximo */
+        margin: 0 auto;  
+    }
+        
+
+    
+    .inlineblock{
+        display: inline-block;
+    }
+
+    .parrafos-principales{
+        color: white;
+        background-color: rgb(45, 40, 40);
+        margin-left: 50px;
+        margin-right: 50px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+    .main-nav{
+        margin-top: 30px;
+        list-style: none;
+        padding-left: 100px;
+        background-color: rgb(212, 215, 192);
+    }
+
+    .main-nav_item{
+        display:inline-block;
+    }
+
+    .menu-nav_item a {
+        color:white;
+        padding:10px;
+        border-radius:3px;
+        text-decoration:none;
+    }
+
+    .main-nav_item a:hover{
+        color: rgb(13, 20, 223);
+    }
+
+    .main-nav_item a::after{
+        content: "|";
+    }
